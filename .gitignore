@@ -116,3 +116,8 @@ $RECYCLE.BIN/
 # Specific to this project
 Downloaded_Music_YouTube/
 playlist_metadata.pkl
+
+# per-machine copies written by ai_skills `skills sync`
+.claude/
+# downloaded audio
+DirectDownloads/
